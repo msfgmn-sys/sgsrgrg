@@ -1,0 +1,6 @@
+{
+  "name": "مذاكرتنا – MZAKERTNA AI",
+  "description": "منصة تعليمية مصرية ذكية متكاملة مدعومة بالذكاء الاصطناعي من المرحلة الابتدائية حتى الثانوية ونظام البكالوريا المصرية الجديد.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
